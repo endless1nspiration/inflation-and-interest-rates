@@ -15,7 +15,7 @@ I wanted to see what happened to prices after the Federal Reserve started raisin
 
 It walks through the dashboard one year at a time, from 2022 to 2026.
 
-VIDEO_HERE
+https://github.com/user-attachments/assets/b53792fc-b8f6-482b-8d4c-c318eeca835e
 
 
 
@@ -26,6 +26,32 @@ I pulled 10 sets of free public data from FRED, the Federal Reserve's data websi
 All of this covers 59 months, from December 2021 to October 2026.
 
 ![Dashboard](dashboard/dashboard.png)
+
+## What the charts show
+
+### Interest rate vs. inflation
+
+![Interest rate vs. inflation](dashboard/main-chart.png)
+
+The blue line is the Fed's interest rate and the red line is inflation. The dotted line is the Fed's 2% goal. In 2022 prices were going up much faster than the Fed's rate. Once the blue line passed the red line in 2023, inflation started coming down. It still hasn't made it all the way back to 2%.
+
+### Is the rate ahead of prices?
+
+![Real interest rate](dashboard/real-rate.png)
+
+This takes the Fed's rate and subtracts inflation. Red bars mean prices were going up faster than the rate, so money sitting in savings was losing value. Since May 2023 the bars have mostly been blue, which means the rate has finally been ahead.
+
+### A warning sign
+
+![Short-term vs. long-term borrowing](dashboard/yield-curve.png)
+
+This compares borrowing money for 10 years against borrowing it for 2 years. When it drops below zero, short-term loans cost more than long-term ones, and that usually comes before the economy slows down. It stayed below zero for 26 months before coming back up in late 2024.
+
+### Home loans
+
+![Mortgage rate vs. 10-year rate](dashboard/mortgage.png)
+
+The black line is the 30-year mortgage rate and the blue line is the 10-year rate. Mortgage rates follow the 10-year rate and usually sit about 2 to 3 points higher. Both are climbing again in 2026, which is why home loans are back around 7.3%.
 
 ## What I found
 
